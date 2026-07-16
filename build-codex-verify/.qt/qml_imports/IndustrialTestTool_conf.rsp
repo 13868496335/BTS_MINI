@@ -1,0 +1,11 @@
+-rootPath
+D:/QT/project01
+-cmake-output
+-output-file
+D:/QT/project01/build-codex-verify/.qt/qml_imports/IndustrialTestTool_conf.cmake
+-importPath
+D:/QT/project01/build-codex-verify
+-importPath
+D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/qml
+-qrcFiles
+D:/QT/project01/build-codex-verify/.qt/rcc/qml_resources.qrc

@@ -1,0 +1,22 @@
+# ninja log v6
+12	114	8017348010424300	mysql/QMYSQLDriverPlugin.version	53e0378f76164ef9
+12	114	8017348010424300	D:/QT/project01/build/qmysql-plugin/mysql/QMYSQLDriverPlugin.version	53e0378f76164ef9
+115	3245	8017348039386710	mysql/QMYSQLDriverPlugin_autogen/timestamp	710ba8730e87eaf4
+115	3245	8017348039386710	mysql/QMYSQLDriverPlugin_autogen/mocs_compilation.cpp	710ba8730e87eaf4
+115	3245	8017348039386710	D:/QT/project01/build/qmysql-plugin/mysql/QMYSQLDriverPlugin_autogen/timestamp	710ba8730e87eaf4
+115	3245	8017348039386710	D:/QT/project01/build/qmysql-plugin/mysql/QMYSQLDriverPlugin_autogen/mocs_compilation.cpp	710ba8730e87eaf4
+3307	3438	8017348043631399	mysql/QMYSQLDriverPlugin_resource.rc	acdfa97592860fe2
+3307	3438	8017348043631399	D:/QT/project01/build/qmysql-plugin/mysql/QMYSQLDriverPlugin_resource.rc	acdfa97592860fe2
+3285	3438	8017348043661414	mysql/meta_types/QMYSQLDriverPlugin_json_file_list.txt	93375cb625d90802
+3285	3438	8017348043661414	mysql/meta_types/QMYSQLDriverPlugin_json_file_list.txt.timestamp	93375cb625d90802
+3285	3438	8017348043661414	D:/QT/project01/build/qmysql-plugin/mysql/meta_types/QMYSQLDriverPlugin_json_file_list.txt	93375cb625d90802
+3285	3438	8017348043661414	D:/QT/project01/build/qmysql-plugin/mysql/meta_types/QMYSQLDriverPlugin_json_file_list.txt.timestamp	93375cb625d90802
+3438	3599	8017348045286588	mysql/meta_types/qt6qmysqldriverplugin_metatypes.json.gen	dc507468dafffaa6
+3438	3599	8017348045286588	mysql/meta_types/qt6qmysqldriverplugin_metatypes.json	dc507468dafffaa6
+3438	3599	8017348045286588	D:/QT/project01/build/qmysql-plugin/mysql/meta_types/qt6qmysqldriverplugin_metatypes.json.gen	dc507468dafffaa6
+3438	3599	8017348045286588	D:/QT/project01/build/qmysql-plugin/mysql/meta_types/qt6qmysqldriverplugin_metatypes.json	dc507468dafffaa6
+3599	3745	8017348045472082	mysql/CMakeFiles/QMYSQLDriverPlugin.dir/QMYSQLDriverPlugin_autogen/mocs_compilation.cpp.obj	4bdb030a5d9dc443
+3635	3878	8017348045824093	mysql/CMakeFiles/QMYSQLDriverPlugin.dir/QMYSQLDriverPlugin_resource.rc.obj	e3094f08109cb6a8
+3612	21688	8017348045603985	mysql/CMakeFiles/QMYSQLDriverPlugin.dir/main.cpp.obj	fa74cdb6cec1e6ed
+3622	33645	8017348045704071	mysql/CMakeFiles/QMYSQLDriverPlugin.dir/qsql_mysql.cpp.obj	dc544576967e159d
+33649	34321	8017348345975253	plugins/sqldrivers/qsqlmysql.dll	91d69a93afbf4523

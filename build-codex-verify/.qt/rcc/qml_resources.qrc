@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="qml/LoginPage.qml">D:/QT/project01/qml/LoginPage.qml</file>
+  </qresource>
+</RCC>
+

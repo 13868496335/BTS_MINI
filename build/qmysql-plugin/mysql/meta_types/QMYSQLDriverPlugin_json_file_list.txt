@@ -1,0 +1,2 @@
+D:/QT/project01/build/qmysql-plugin/mysql/QMYSQLDriverPlugin_autogen/include/main.moc.json
+D:/QT/project01/build/qmysql-plugin/mysql/QMYSQLDriverPlugin_autogen/include/moc_qsql_mysql_p.cpp.json

@@ -1,0 +1,41 @@
+SPDXVersion: SPDX-2.3
+DataLicense: CC0-1.0
+SPDXID: SPDXRef-DOCUMENT
+DocumentName: qsqlitedriverplugins-6.11.0
+DocumentNamespace: https://qt.io/spdxdocs/qsqlitedriverplugins-6.11.0-host-windows-amd64-target-windows-mingw-amd64-146e1a9a-6e82-5ddf-8d08-e4f4a4e98802
+Creator: Organization: TheQtCompany
+Creator: Tool: Qt Build System
+CreatorComment: <text>This SPDX document was created from CMake 3.30.5, using the qt
+build system from https://code.qt.io/cgit/qt/qtbase.git/tree/cmake/QtPublicSbomHelpers.cmake</text>
+Created: 2026-05-29T05:12:45Z${QT_SBOM_EXTERNAL_DOC_REFS}
+
+PackageName: GNU
+SPDXID: SPDXRef-compiler
+PackageVersion: 13.1.0
+PackageDownloadLocation: NOASSERTION
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PackageSupplier: Organization: Anonymous
+FilesAnalyzed: false
+PackageSummary: <text>The compiler as identified by CMake, running on Windows (AMD64)</text>
+PrimaryPackagePurpose: APPLICATION
+Relationship: SPDXRef-compiler BUILD_DEPENDENCY_OF SPDXRef-Package-qsqlitedriverplugins
+RelationshipComment: <text>SPDXRef-Package-qsqlitedriverplugins is built by compiler GNU version 13.1.0</text>
+
+PackageName: qsqlitedriverplugins
+SPDXID: SPDXRef-Package-qsqlitedriverplugins
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qsqlitedriverplugins:6.11.0:*:*:*:*:*:*:*
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qsqlitedriverplugins@6.11.0
+PackageVersion: 6.11.0
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qsqlitedriverplugins@6.11.0
+PackageSupplier: Organization: TheQtCompany
+PackageDownloadLocation: git://code.qt.io/qt/qsqlitedriverplugins.git
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: Copyright (C) The Qt Company Ltd. and other contributors.
+PackageHomePage: https://qt.io
+PackageComment: <text>Built by CMake 3.30.5 with RelWithDebInfo configuration for Windows (AMD64)</text>
+FilesAnalyzed: false
+BuiltDate: 2026-05-29T05:12:45Z
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-Package-qsqlitedriverplugins

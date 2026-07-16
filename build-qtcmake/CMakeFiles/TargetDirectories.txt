@@ -1,0 +1,6 @@
+D:/QT/project01/build-qtcmake/CMakeFiles/IndustrialTestTool.dir
+D:/QT/project01/build-qtcmake/CMakeFiles/IndustrialTestTool_qmlimportscan.dir
+D:/QT/project01/build-qtcmake/CMakeFiles/edit_cache.dir
+D:/QT/project01/build-qtcmake/CMakeFiles/rebuild_cache.dir
+D:/QT/project01/build-qtcmake/CMakeFiles/IndustrialTestTool_autogen_timestamp_deps.dir
+D:/QT/project01/build-qtcmake/CMakeFiles/IndustrialTestTool_autogen.dir

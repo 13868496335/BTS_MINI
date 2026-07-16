@@ -1,0 +1,6 @@
+# ninja log v6
+3	162	8017347647468166	CMakeFiles/lib1.dir/lib1.cpp.obj	4b392244e3336c49
+167	553	8017347652655960	liblib1.dll	5068f7a94825a8db
+167	553	8017347652655960	liblib1.dll.a	5068f7a94825a8db
+553	647	8017347652971389	CMakeFiles/print_lib_path	451cac8fdcec0c4
+553	647	8017347652971389	D:/QT/project01/build/qmysql-plugin/config.tests/binary_for_strip_built/CMakeFiles/print_lib_path	451cac8fdcec0c4

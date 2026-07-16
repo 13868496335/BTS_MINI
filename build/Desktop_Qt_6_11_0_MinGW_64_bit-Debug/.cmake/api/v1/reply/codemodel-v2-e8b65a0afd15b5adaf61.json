@@ -1,0 +1,123 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "IndustrialTestTool",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "IndustrialTestTool::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-IndustrialTestTool-Debug-5eab59feed69a61f8257.json",
+					"name" : "IndustrialTestTool",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "IndustrialTestTool_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-IndustrialTestTool_autogen-Debug-34dfddd962ff4eb9ea06.json",
+					"name" : "IndustrialTestTool_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "IndustrialTestTool_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-IndustrialTestTool_autogen_timestamp_deps-Debug-24eeaca3f75ccf93e155.json",
+					"name" : "IndustrialTestTool_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "IndustrialTestTool_lrelease::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-IndustrialTestTool_lrelease-Debug-88b4d8f57dbc4a864c49.json",
+					"name" : "IndustrialTestTool_lrelease",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "IndustrialTestTool_lupdate::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-IndustrialTestTool_lupdate-Debug-12676a8ec3b6800cc4a4.json",
+					"name" : "IndustrialTestTool_lupdate",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "IndustrialTestTool_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-IndustrialTestTool_qmlimportscan-Debug-f3315f63757425c4ecdf.json",
+					"name" : "IndustrialTestTool_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "release_translations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-release_translations-Debug-39370a5ac0dbd85ca59d.json",
+					"name" : "release_translations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "update_translations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-update_translations-Debug-444f9e9378c4a501d075.json",
+					"name" : "update_translations",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/QT/project01/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug",
+		"source" : "D:/QT/project01"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

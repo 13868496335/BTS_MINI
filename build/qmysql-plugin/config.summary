@@ -1,0 +1,20 @@
+
+Qt Sql Drivers:
+  DB2 (IBM) .............................. no
+  sql_ibase .............................. no
+  sql_mysql .............................. yes
+  sql_oci ................................ no
+  sql_odbc ............................... no
+  sql_psql ............................... no
+  sql_sqlite ............................. no
+    Using system provided SQLite ......... no
+  sql_mimer .............................. no
+SBOM:
+  Generate SBOM .......................... yes
+  Generate SPDX v2.3 ..................... yes
+  Generate SPDX v2.3 JSON ................ yes (skipped if dependencies are missing)
+  Verify   SPDX v2.3 JSON ................ yes (skipped if dependencies are missing)
+  Generate CyloneDX v1.6 ................. no (skipped if dependencies are missing)
+  Verify   CyloneDX v1.6 ................. yes (skipped if dependencies are missing)
+  SBOM Python interpreter ................ Not found
+  Generate source SPDX SBOM .............. no

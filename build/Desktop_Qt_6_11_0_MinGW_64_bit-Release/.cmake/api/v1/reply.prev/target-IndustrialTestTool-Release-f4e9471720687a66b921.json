@@ -1,0 +1,1353 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "IndustrialTestTool.exe"
+		},
+		{
+			"path" : "IndustrialTestTool.pdb"
+		}
+	],
+	"backtrace" : 4,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"_qt_internal_create_executable",
+			"qt6_add_executable",
+			"qt_add_executable",
+			"target_link_libraries",
+			"set_target_properties",
+			"include",
+			"find_package",
+			"find_dependency",
+			"_qt_internal_find_qt_dependencies",
+			"add_dependencies",
+			"_qt_internal_scan_qml_imports",
+			"_qt_internal_generate_deploy_qml_imports_script",
+			"cmake_language",
+			"_qt_internal_finalize_executable",
+			"qt6_finalize_target",
+			"qt_finalize_executable",
+			"target_include_directories",
+			"target_sources",
+			"__qt_propagate_generated_resource",
+			"_qt_internal_process_resource",
+			"qt6_add_resources",
+			"qt_add_resources",
+			"_qt_internal_expose_deferred_files_to_ide",
+			"_qt_internal_expose_source_file_to_ide",
+			"qt6_add_translations"
+		],
+		"files" : 
+		[
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6Core/Qt6CoreMacros.cmake",
+			"CMakeLists.txt",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6Network/Qt6NetworkTargets.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6Network/Qt6NetworkConfig.cmake",
+			"build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/.qtcreator/cmake-helper/maintenance_tool_provider.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/Tools/CMake_64/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6Qml/Qt6QmlDependencies.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6Qml/Qt6QmlConfig.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6Quick/Qt6QuickTargets.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6Charts/Qt6ChartsTargets.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6Charts/Qt6ChartsConfig.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsTargets.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsConfig.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6Core/Qt6CoreTargets.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfig.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsDependencies.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateTargets.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateConfig.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6Core/Qt6CoreDependencies.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6Qml/Qt6QmlTargets.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6Gui/Qt6GuiTargets.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6Qml/Qt6QmlMacros.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6LinguistTools/Qt6LinguistToolsMacros.cmake",
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6LinguistTools/Qt6LinguistToolsMacros.cmake:844:EVAL"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 59,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 1031,
+				"parent" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 687,
+				"parent" : 2
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 766,
+				"parent" : 3
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 79,
+				"parent" : 0
+			},
+			{
+				"command" : 7,
+				"file" : 1,
+				"line" : 8,
+				"parent" : 0
+			},
+			{
+				"command" : 7,
+				"file" : 4,
+				"line" : 234,
+				"parent" : 6
+			},
+			{
+				"file" : 10,
+				"parent" : 7
+			},
+			{
+				"command" : 6,
+				"file" : 10,
+				"line" : 40,
+				"parent" : 8
+			},
+			{
+				"file" : 9,
+				"parent" : 9
+			},
+			{
+				"command" : 9,
+				"file" : 9,
+				"line" : 50,
+				"parent" : 10
+			},
+			{
+				"command" : 8,
+				"file" : 6,
+				"line" : 142,
+				"parent" : 11
+			},
+			{
+				"command" : 7,
+				"file" : 5,
+				"line" : 76,
+				"parent" : 12
+			},
+			{
+				"command" : 7,
+				"file" : 4,
+				"line" : 252,
+				"parent" : 13
+			},
+			{
+				"file" : 8,
+				"parent" : 14
+			},
+			{
+				"command" : 6,
+				"file" : 8,
+				"line" : 43,
+				"parent" : 15
+			},
+			{
+				"file" : 7,
+				"parent" : 16
+			},
+			{
+				"command" : 9,
+				"file" : 7,
+				"line" : 50,
+				"parent" : 17
+			},
+			{
+				"command" : 8,
+				"file" : 6,
+				"line" : 142,
+				"parent" : 18
+			},
+			{
+				"command" : 7,
+				"file" : 5,
+				"line" : 76,
+				"parent" : 19
+			},
+			{
+				"command" : 7,
+				"file" : 4,
+				"line" : 252,
+				"parent" : 20
+			},
+			{
+				"file" : 3,
+				"parent" : 21
+			},
+			{
+				"command" : 6,
+				"file" : 3,
+				"line" : 55,
+				"parent" : 22
+			},
+			{
+				"file" : 2,
+				"parent" : 23
+			},
+			{
+				"command" : 5,
+				"file" : 2,
+				"line" : 61,
+				"parent" : 24
+			},
+			{
+				"command" : 6,
+				"file" : 10,
+				"line" : 55,
+				"parent" : 8
+			},
+			{
+				"file" : 11,
+				"parent" : 26
+			},
+			{
+				"command" : 5,
+				"file" : 11,
+				"line" : 61,
+				"parent" : 27
+			},
+			{
+				"command" : 7,
+				"file" : 4,
+				"line" : 234,
+				"parent" : 6
+			},
+			{
+				"file" : 13,
+				"parent" : 29
+			},
+			{
+				"command" : 6,
+				"file" : 13,
+				"line" : 55,
+				"parent" : 30
+			},
+			{
+				"file" : 12,
+				"parent" : 31
+			},
+			{
+				"command" : 5,
+				"file" : 12,
+				"line" : 61,
+				"parent" : 32
+			},
+			{
+				"command" : 7,
+				"file" : 4,
+				"line" : 234,
+				"parent" : 6
+			},
+			{
+				"file" : 15,
+				"parent" : 34
+			},
+			{
+				"command" : 6,
+				"file" : 15,
+				"line" : 55,
+				"parent" : 35
+			},
+			{
+				"file" : 14,
+				"parent" : 36
+			},
+			{
+				"command" : 5,
+				"file" : 14,
+				"line" : 61,
+				"parent" : 37
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 688,
+				"parent" : 2
+			},
+			{
+				"command" : 6,
+				"file" : 15,
+				"line" : 40,
+				"parent" : 35
+			},
+			{
+				"file" : 18,
+				"parent" : 40
+			},
+			{
+				"command" : 9,
+				"file" : 18,
+				"line" : 50,
+				"parent" : 41
+			},
+			{
+				"command" : 8,
+				"file" : 6,
+				"line" : 142,
+				"parent" : 42
+			},
+			{
+				"command" : 7,
+				"file" : 5,
+				"line" : 76,
+				"parent" : 43
+			},
+			{
+				"command" : 7,
+				"file" : 4,
+				"line" : 252,
+				"parent" : 44
+			},
+			{
+				"file" : 17,
+				"parent" : 45
+			},
+			{
+				"command" : 6,
+				"file" : 17,
+				"line" : 57,
+				"parent" : 46
+			},
+			{
+				"file" : 16,
+				"parent" : 47
+			},
+			{
+				"command" : 5,
+				"file" : 16,
+				"line" : 61,
+				"parent" : 48
+			},
+			{
+				"command" : 6,
+				"file" : 17,
+				"line" : 42,
+				"parent" : 46
+			},
+			{
+				"file" : 21,
+				"parent" : 50
+			},
+			{
+				"command" : 9,
+				"file" : 21,
+				"line" : 51,
+				"parent" : 51
+			},
+			{
+				"command" : 8,
+				"file" : 6,
+				"line" : 142,
+				"parent" : 52
+			},
+			{
+				"command" : 7,
+				"file" : 5,
+				"line" : 76,
+				"parent" : 53
+			},
+			{
+				"command" : 7,
+				"file" : 4,
+				"line" : 252,
+				"parent" : 54
+			},
+			{
+				"file" : 20,
+				"parent" : 55
+			},
+			{
+				"command" : 6,
+				"file" : 20,
+				"line" : 55,
+				"parent" : 56
+			},
+			{
+				"file" : 19,
+				"parent" : 57
+			},
+			{
+				"command" : 5,
+				"file" : 19,
+				"line" : 61,
+				"parent" : 58
+			},
+			{
+				"command" : 6,
+				"file" : 8,
+				"line" : 58,
+				"parent" : 15
+			},
+			{
+				"file" : 22,
+				"parent" : 60
+			},
+			{
+				"command" : 5,
+				"file" : 22,
+				"line" : 61,
+				"parent" : 61
+			},
+			{
+				"command" : 8,
+				"file" : 6,
+				"line" : 142,
+				"parent" : 42
+			},
+			{
+				"command" : 7,
+				"file" : 5,
+				"line" : 76,
+				"parent" : 63
+			},
+			{
+				"command" : 7,
+				"file" : 4,
+				"line" : 252,
+				"parent" : 64
+			},
+			{
+				"file" : 24,
+				"parent" : 65
+			},
+			{
+				"command" : 6,
+				"file" : 24,
+				"line" : 55,
+				"parent" : 66
+			},
+			{
+				"file" : 23,
+				"parent" : 67
+			},
+			{
+				"command" : 5,
+				"file" : 23,
+				"line" : 61,
+				"parent" : 68
+			},
+			{
+				"command" : 16,
+				"file" : 1,
+				"line" : 92,
+				"parent" : 0
+			},
+			{
+				"command" : 15,
+				"file" : 0,
+				"line" : 1039,
+				"parent" : 70
+			},
+			{
+				"command" : 14,
+				"file" : 0,
+				"line" : 896,
+				"parent" : 71
+			},
+			{
+				"command" : 13,
+				"file" : 0,
+				"line" : 818,
+				"parent" : 72
+			},
+			{
+				"command" : 12,
+				"file" : 0,
+				"line" : 818,
+				"parent" : 73
+			},
+			{
+				"command" : 11,
+				"file" : 25,
+				"line" : 4921,
+				"parent" : 74
+			},
+			{
+				"command" : 10,
+				"file" : 25,
+				"line" : 4696,
+				"parent" : 75
+			},
+			{
+				"command" : 17,
+				"file" : 1,
+				"line" : 75,
+				"parent" : 0
+			},
+			{
+				"command" : 22,
+				"file" : 1,
+				"line" : 64,
+				"parent" : 0
+			},
+			{
+				"command" : 21,
+				"file" : 0,
+				"line" : 499,
+				"parent" : 78
+			},
+			{
+				"command" : 20,
+				"file" : 0,
+				"line" : 419,
+				"parent" : 79
+			},
+			{
+				"command" : 19,
+				"file" : 0,
+				"line" : 2655,
+				"parent" : 80
+			},
+			{
+				"command" : 18,
+				"file" : 0,
+				"line" : 2195,
+				"parent" : 81
+			},
+			{
+				"command" : 23,
+				"file" : 0,
+				"line" : 890,
+				"parent" : 71
+			},
+			{
+				"command" : 18,
+				"file" : 0,
+				"line" : 2320,
+				"parent" : 83
+			},
+			{
+				"file" : 1,
+				"line" : -1,
+				"parent" : 0
+			},
+			{
+				"command" : 25,
+				"file" : 27,
+				"line" : 1,
+				"parent" : 85
+			},
+			{
+				"command" : 24,
+				"file" : 26,
+				"line" : 889,
+				"parent" : 86
+			},
+			{
+				"command" : 23,
+				"file" : 0,
+				"line" : 2245,
+				"parent" : 87
+			},
+			{
+				"command" : 18,
+				"file" : 0,
+				"line" : 2320,
+				"parent" : 88
+			},
+			{
+				"command" : 21,
+				"file" : 26,
+				"line" : 922,
+				"parent" : 86
+			},
+			{
+				"command" : 20,
+				"file" : 0,
+				"line" : 419,
+				"parent" : 90
+			},
+			{
+				"command" : 24,
+				"file" : 0,
+				"line" : 2460,
+				"parent" : 91
+			},
+			{
+				"command" : 23,
+				"file" : 0,
+				"line" : 2245,
+				"parent" : 92
+			},
+			{
+				"command" : 18,
+				"file" : 0,
+				"line" : 2320,
+				"parent" : 93
+			},
+			{
+				"command" : 24,
+				"file" : 0,
+				"line" : 2529,
+				"parent" : 91
+			},
+			{
+				"command" : 23,
+				"file" : 0,
+				"line" : 2245,
+				"parent" : 95
+			},
+			{
+				"command" : 18,
+				"file" : 0,
+				"line" : 2320,
+				"parent" : 96
+			},
+			{
+				"command" : 19,
+				"file" : 0,
+				"line" : 2655,
+				"parent" : 91
+			},
+			{
+				"command" : 18,
+				"file" : 0,
+				"line" : 2195,
+				"parent" : 98
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-O3 -DNDEBUG -std=gnu++17 -fdiagnostics-color=always"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 39,
+					"define" : "MINGW_HAS_SECURE_API=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "QT_CHARTS_LIB"
+				},
+				{
+					"backtrace" : 39,
+					"define" : "QT_CORE_LIB"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "QT_GUI_LIB"
+				},
+				{
+					"backtrace" : 39,
+					"define" : "QT_NEEDS_QMAIN"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "QT_NETWORK_LIB"
+				},
+				{
+					"backtrace" : 39,
+					"define" : "QT_NO_DEBUG"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "QT_OPENGLWIDGETS_LIB"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "QT_OPENGL_LIB"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "QT_QMLINTEGRATION_LIB"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "QT_QML_LIB"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "QT_QUICK_LIB"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "QT_SQL_LIB"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "QT_WIDGETS_LIB"
+				},
+				{
+					"backtrace" : 39,
+					"define" : "UNICODE"
+				},
+				{
+					"backtrace" : 39,
+					"define" : "WIN32"
+				},
+				{
+					"backtrace" : 39,
+					"define" : "WIN64"
+				},
+				{
+					"backtrace" : 39,
+					"define" : "_ENABLE_EXTENDED_ALIGNED_STORAGE"
+				},
+				{
+					"backtrace" : 39,
+					"define" : "_UNICODE"
+				},
+				{
+					"backtrace" : 39,
+					"define" : "_WIN64"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 0,
+					"path" : "D:/QT/project01/build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/IndustrialTestTool_autogen/include"
+				},
+				{
+					"backtrace" : 77,
+					"path" : "D:/QT/project01/src"
+				},
+				{
+					"backtrace" : 39,
+					"isSystem" : true,
+					"path" : "D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/include/QtCore"
+				},
+				{
+					"backtrace" : 39,
+					"isSystem" : true,
+					"path" : "D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/include"
+				},
+				{
+					"backtrace" : 39,
+					"isSystem" : true,
+					"path" : "D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/mkspecs/win32-g++"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/include/QtWidgets"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/include/QtGui"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/include/QtQuick"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/include/QtQml"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/include/QtQmlIntegration"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/include/QtNetwork"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/include/QtOpenGL"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/include/QtSql"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/include/QtCharts"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/include/QtOpenGLWidgets"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					39,
+					39
+				],
+				"standard" : "17"
+			},
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				4,
+				6,
+				8,
+				10,
+				12,
+				14,
+				16,
+				19,
+				21,
+				23,
+				25,
+				27,
+				29,
+				31,
+				33,
+				35,
+				37,
+				43
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 76,
+			"id" : "IndustrialTestTool_qmlimportscan::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 0,
+			"id" : "IndustrialTestTool_autogen::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "IndustrialTestTool_autogen_timestamp_deps::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "IndustrialTestTool::@6890427a1f51a3e7e1df",
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-O3 -DNDEBUG",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "-mwindows",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "D:\\SOFTWARE\\LIFE\\C++\\QT\\log\\6.11.0\\mingw_64\\lib\\libQt6Quick.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "D:\\SOFTWARE\\LIFE\\C++\\QT\\log\\6.11.0\\mingw_64\\lib\\libQt6Sql.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "D:\\SOFTWARE\\LIFE\\C++\\QT\\log\\6.11.0\\mingw_64\\lib\\libQt6Charts.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "D:\\SOFTWARE\\LIFE\\C++\\QT\\log\\6.11.0\\mingw_64\\lib\\libQt6Qml.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "D:\\SOFTWARE\\LIFE\\C++\\QT\\log\\6.11.0\\mingw_64\\lib\\libQt6Network.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 25,
+				"fragment" : "-lws2_32",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 28,
+				"fragment" : "-luser32",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 33,
+				"fragment" : "D:\\SOFTWARE\\LIFE\\C++\\QT\\log\\6.11.0\\mingw_64\\lib\\libQt6OpenGLWidgets.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "D:\\SOFTWARE\\LIFE\\C++\\QT\\log\\6.11.0\\mingw_64\\lib\\libQt6Widgets.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 28,
+				"fragment" : "D:\\SOFTWARE\\LIFE\\C++\\QT\\log\\6.11.0\\mingw_64\\lib\\libQt6OpenGL.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 38,
+				"fragment" : "D:\\SOFTWARE\\LIFE\\C++\\QT\\log\\6.11.0\\mingw_64\\lib\\libQt6Gui.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 39,
+				"fragment" : "D:\\SOFTWARE\\LIFE\\C++\\QT\\log\\6.11.0\\mingw_64\\lib\\libQt6Core.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 49,
+				"fragment" : "-lmpr",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 49,
+				"fragment" : "-luserenv",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 59,
+				"fragment" : "-lmingw32",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 59,
+				"fragment" : "D:\\SOFTWARE\\LIFE\\C++\\QT\\log\\6.11.0\\mingw_64\\lib\\libQt6EntryPoint.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 62,
+				"fragment" : "-lshell32",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 69,
+				"fragment" : "-ld3d11",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 69,
+				"fragment" : "-ldxgi",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 69,
+				"fragment" : "-ldxguid",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 69,
+				"fragment" : "-ld3d12",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "IndustrialTestTool",
+	"nameOnDisk" : "IndustrialTestTool.exe",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files\\Generated",
+			"sourceIndexes" : 
+			[
+				0,
+				37,
+				38,
+				44
+			]
+		},
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				1,
+				2,
+				4,
+				6,
+				8,
+				10,
+				12,
+				14,
+				16,
+				19,
+				21,
+				23,
+				25,
+				27,
+				29,
+				31,
+				33,
+				35,
+				43
+			]
+		},
+		{
+			"name" : "Header Files",
+			"sourceIndexes" : 
+			[
+				3,
+				5,
+				7,
+				9,
+				11,
+				13,
+				15,
+				17,
+				18,
+				20,
+				22,
+				24,
+				26,
+				28,
+				30,
+				32,
+				34,
+				36
+			]
+		},
+		{
+			"name" : "Resources",
+			"sourceIndexes" : 
+			[
+				39,
+				41
+			]
+		},
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				40,
+				42
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				45,
+				46,
+				47,
+				48
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/IndustrialTestTool_autogen/mocs_compilation.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "src/main.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "src/acquisition/AcquisitionService.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "src/acquisition/AcquisitionService.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "src/auth/AuthController.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "src/auth/AuthController.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "src/auth/UserRepository.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "src/auth/UserRepository.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "src/common/AppPaths.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "src/common/AppPaths.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "src/common/Logger.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "src/common/Logger.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "src/common/PasswordUtil.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "src/common/PasswordUtil.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "src/config/AppConfig.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "src/config/AppConfig.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "src/config/SystemConfig.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "src/config/SystemConfig.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"path" : "src/domain/Models.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "src/network/DeviceClient.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "src/network/DeviceClient.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "src/network/Protocol.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "src/network/Protocol.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "src/network/VirtualDeviceServer.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "src/network/VirtualDeviceServer.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "src/storage/DatabaseManager.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "src/storage/DatabaseManager.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "src/ui/ChannelCard.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "src/ui/ChannelCard.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "src/ui/ChannelDataWindow.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "src/ui/ChannelDataWindow.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "src/ui/ChannelInfoDialog.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "src/ui/ChannelInfoDialog.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "src/ui/LogDialog.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "src/ui/LogDialog.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "src/ui/MainWindow.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "src/ui/MainWindow.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 82,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/.qt/rcc/qrc_qml_resources.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 84,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/.qt/rcc/qml_resources.qrc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 84,
+			"path" : "qml/LoginPage.qml",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 89,
+			"path" : "i18n/IndustrialTestTool_zh_CN.ts",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 94,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/.qt/rcc/IndustrialTestTool_translations.qrc",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 97,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/IndustrialTestTool_zh_CN.qm",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 99,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/.qt/rcc/qrc_IndustrialTestTool_translations.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/IndustrialTestTool_autogen/timestamp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/.qt/rcc/qrc_qml_resources.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/IndustrialTestTool_zh_CN.qm.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/.qt/rcc/qrc_IndustrialTestTool_translations.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/IndustrialTestTool_autogen/timestamp.rule",
+			"sourceGroupIndex" : 5
+		}
+	],
+	"type" : "EXECUTABLE"
+}

@@ -1,0 +1,3 @@
+D:\SOFTWARE\LIFE\C++\QT\log\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\IndustrialTestTool.dir/objects.a
+D:\SOFTWARE\LIFE\C++\QT\log\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\IndustrialTestTool.dir/objects.a @CMakeFiles\IndustrialTestTool.dir\objects1.rsp
+D:\SOFTWARE\LIFE\C++\QT\log\Tools\mingw1310_64\bin\c++.exe -mwindows -Wl,--whole-archive CMakeFiles\IndustrialTestTool.dir/objects.a -Wl,--no-whole-archive -o IndustrialTestTool.exe -Wl,--out-implib,libIndustrialTestTool.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\IndustrialTestTool.dir\linkLibs.rsp

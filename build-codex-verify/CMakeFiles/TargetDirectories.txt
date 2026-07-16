@@ -1,0 +1,10 @@
+D:/QT/project01/build-codex-verify/CMakeFiles/IndustrialTestTool.dir
+D:/QT/project01/build-codex-verify/CMakeFiles/IndustrialTestTool_qmlimportscan.dir
+D:/QT/project01/build-codex-verify/CMakeFiles/IndustrialTestTool_lupdate.dir
+D:/QT/project01/build-codex-verify/CMakeFiles/update_translations.dir
+D:/QT/project01/build-codex-verify/CMakeFiles/IndustrialTestTool_lrelease.dir
+D:/QT/project01/build-codex-verify/CMakeFiles/release_translations.dir
+D:/QT/project01/build-codex-verify/CMakeFiles/edit_cache.dir
+D:/QT/project01/build-codex-verify/CMakeFiles/rebuild_cache.dir
+D:/QT/project01/build-codex-verify/CMakeFiles/IndustrialTestTool_autogen_timestamp_deps.dir
+D:/QT/project01/build-codex-verify/CMakeFiles/IndustrialTestTool_autogen.dir

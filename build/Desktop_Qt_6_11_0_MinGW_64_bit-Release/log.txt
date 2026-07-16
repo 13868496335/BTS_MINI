@@ -1,0 +1,7 @@
+这个项目我用qt creator 的debug可以跑，但是用release不能跑，帮我查查原因，执行IndustrialTestTool.exe > log.txt 2>&1会报以下内容：
+QCoreApplication::applicationDirPath: Please instantiate the QApplication object first
+QCoreApplication::applicationDirPath: Please instantiate the QApplication object first
+QCoreApplication::applicationDirPath: Please instantiate the QApplication object first
+QCoreApplication::applicationDirPath: Please instantiate the QApplication object first
+QCoreApplication::applicationDirPath: Please instantiate the QApplication object first
+QCoreApplication::applicationDirPath: Please instantiate the QApplication object first

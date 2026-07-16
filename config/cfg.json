@@ -1,0 +1,17 @@
+{
+    "mysql": {
+        "driver": "QMYSQL",
+        "host": "127.0.0.1",
+        "port": 3306,
+        "structDatabase": "bts-struct",
+        "dataDatabase": "bts-data",
+        "username": "root",
+        "password": "123456",
+        "poolSize": 8
+    },
+    "virtualServer": {
+        "host": "127.0.0.1",
+        "port": 9001,
+        "sampleIntervalMs": 1000
+    }
+}

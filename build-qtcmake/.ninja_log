@@ -1,0 +1,20 @@
+# ninja log v6
+17	605	8014925354686410	.qt/qml_imports/IndustrialTestTool_build.cmake	62886d85691e8a1b
+17	605	8014925354686410	D:/QT/project01/build-qtcmake/.qt/qml_imports/IndustrialTestTool_build.cmake	62886d85691e8a1b
+608	2588	8014925372538282	IndustrialTestTool_autogen/timestamp	97df3633cf517f21
+608	2588	8014925372538282	IndustrialTestTool_autogen/mocs_compilation.cpp	97df3633cf517f21
+608	2588	8014925372538282	D:/QT/project01/build-qtcmake/IndustrialTestTool_autogen/timestamp	97df3633cf517f21
+608	2588	8014925372538282	D:/QT/project01/build-qtcmake/IndustrialTestTool_autogen/mocs_compilation.cpp	97df3633cf517f21
+2666	3122	8014925375508890	CMakeFiles/IndustrialTestTool.dir/src/chart/ChartPlaceholder.cpp.obj	b3dedc1156545a8a
+2734	23391	8014925376181895	CMakeFiles/IndustrialTestTool.dir/src/config/AppConfig.cpp.obj	6a650279c9851d29
+2713	23923	8014925375971883	CMakeFiles/IndustrialTestTool.dir/src/common/PasswordUtil.cpp.obj	45d2a6811abfce5c
+2636	24347	8014925375198931	CMakeFiles/IndustrialTestTool.dir/src/auth/AuthController.cpp.obj	df8c305b30cc4388
+2649	26289	8014925375338923	CMakeFiles/IndustrialTestTool.dir/src/auth/UserRepository.cpp.obj	80d621bd8a4913c2
+2966	26895	8014925378502215	CMakeFiles/IndustrialTestTool.dir/src/storage/DatabaseManager.cpp.obj	b65ec773de4e0aa
+2609	28800	8014925374938855	CMakeFiles/IndustrialTestTool.dir/IndustrialTestTool_autogen/mocs_compilation.cpp.obj	3a60b96224a55041
+2686	29125	8014925375699052	CMakeFiles/IndustrialTestTool.dir/src/common/AppPaths.cpp.obj	b75fa6ae385bcde1
+2982	29168	8014925378672364	CMakeFiles/IndustrialTestTool.dir/src/ui/MainWindow.cpp.obj	f86d1757f5b2fe25
+2909	29248	8014925377942686	CMakeFiles/IndustrialTestTool.dir/src/serial/SerialDebugWidget.cpp.obj	7495b218bbd2882f
+2751	29275	8014925376361885	CMakeFiles/IndustrialTestTool.dir/src/monitor/MonitorWidget.cpp.obj	38485d66ada8ee9
+2623	30059	8014925375069902	CMakeFiles/IndustrialTestTool.dir/src/main.cpp.obj	b8639753829048e7
+30060	33511	8014925649460611	IndustrialTestTool.exe	f42ee417763a40a4

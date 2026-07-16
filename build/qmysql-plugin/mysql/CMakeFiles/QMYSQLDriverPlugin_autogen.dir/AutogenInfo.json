@@ -1,0 +1,136 @@
+{
+	"AUTOGEN_COMMAND_LINE_LENGTH_MAX" : 32000,
+	"BUILD_DIR" : "D:/QT/project01/build/qmysql-plugin/mysql/QMYSQLDriverPlugin_autogen",
+	"CMAKE_BINARY_DIR" : "D:/QT/project01/build/qmysql-plugin",
+	"CMAKE_CURRENT_BINARY_DIR" : "D:/QT/project01/build/qmysql-plugin/mysql",
+	"CMAKE_CURRENT_SOURCE_DIR" : "D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/Src/qtbase/src/plugins/sqldrivers/mysql",
+	"CMAKE_EXECUTABLE" : "D:/SOFTWARE/LIFE/C++/QT/log/Tools/CMake_64/bin/cmake.exe",
+	"CMAKE_LIST_FILES" : 
+	[
+		"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/Src/qtbase/src/plugins/sqldrivers/mysql/CMakeLists.txt",
+		"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6/QtPluginConfig.cmake.in",
+		"D:/SOFTWARE/LIFE/C++/QT/log/Tools/CMake_64/share/cmake-3.30/Modules/BasicConfigVersion-AnyNewerVersion.cmake.in",
+		"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/lib/cmake/Qt6/QtCMakePackageVersionFile.cmake.in"
+	],
+	"CMAKE_SOURCE_DIR" : "D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/Src/qtbase/src/plugins/sqldrivers",
+	"CROSS_CONFIG" : false,
+	"DEP_FILE" : "D:/QT/project01/build/qmysql-plugin/mysql/QMYSQLDriverPlugin_autogen/deps",
+	"DEP_FILE_RULE_NAME" : "QMYSQLDriverPlugin_autogen/timestamp",
+	"HEADERS" : 
+	[
+		[
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/Src/qtbase/src/plugins/sqldrivers/mysql/qsql_mysql_p.h",
+			"Mu",
+			"EWIEGA46WW/moc_qsql_mysql_p.cpp",
+			null
+		]
+	],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "D:/QT/project01/build/qmysql-plugin/mysql/QMYSQLDriverPlugin_autogen/include",
+	"MOC_COMPILATION_FILE" : "D:/QT/project01/build/qmysql-plugin/mysql/QMYSQLDriverPlugin_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : 
+	[
+		"MINGW_HAS_SECURE_API=1",
+		"NOMINMAX",
+		"QMYSQLDriverPlugin_EXPORTS",
+		"QT_CORE_LIB",
+		"QT_DEPRECATED_WARNINGS",
+		"QT_EXPLICIT_QFILE_CONSTRUCTION_FROM_PATH",
+		"QT_NO_CAST_FROM_ASCII",
+		"QT_NO_CAST_TO_ASCII",
+		"QT_NO_CONTEXTLESS_CONNECT",
+		"QT_NO_DEBUG",
+		"QT_NO_EXCEPTIONS",
+		"QT_NO_FOREACH",
+		"QT_NO_JAVA_STYLE_ITERATORS",
+		"QT_NO_NARROWING_CONVERSIONS_IN_CONNECT",
+		"QT_NO_QASCONST",
+		"QT_NO_QEXCHANGE",
+		"QT_NO_QSNPRINTF",
+		"QT_NO_STD_FORMAT_SUPPORT",
+		"QT_PLUGIN",
+		"QT_SQL_LIB",
+		"QT_USE_QSTRINGBUILDER",
+		"UNICODE",
+		"WIN32",
+		"WIN64",
+		"_ENABLE_EXTENDED_ALIGNED_STORAGE",
+		"_GLIBCXX_ASSERTIONS",
+		"_UNICODE",
+		"_WIN64"
+	],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/Src/qtbase/src/plugins/sqldrivers/mysql",
+		"D:/QT/project01/build/qmysql-plugin/mysql",
+		"D:/QT/project01/build/qmysql-plugin/include",
+		"D:/SOFTWARE/OFFICE/mysql-5.7.10-winx64/include",
+		"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/include/QtCore",
+		"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/include",
+		"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/mkspecs/win32-g++",
+		"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/include/QtCore/6.11.0",
+		"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/include/QtCore/6.11.0/QtCore",
+		"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/include/QtSql",
+		"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/include/QtSql/6.11.0",
+		"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/include/QtSql/6.11.0/QtSql",
+		"D:/SOFTWARE/LIFE/C++/QT/log/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++",
+		"D:/SOFTWARE/LIFE/C++/QT/log/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32",
+		"D:/SOFTWARE/LIFE/C++/QT/log/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/backward",
+		"D:/SOFTWARE/LIFE/C++/QT/log/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include",
+		"D:/SOFTWARE/LIFE/C++/QT/log/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include-fixed",
+		"D:/SOFTWARE/LIFE/C++/QT/log/Tools/mingw1310_64/x86_64-w64-mingw32/include"
+	],
+	"MOC_MACRO_NAMES" : 
+	[
+		"Q_OBJECT",
+		"Q_GADGET",
+		"Q_NAMESPACE",
+		"Q_NAMESPACE_EXPORT",
+		"Q_GADGET_EXPORT",
+		"Q_ENUM_NS"
+	],
+	"MOC_OPTIONS" : [ "-DWIN32", "-DWIN32", "--output-json" ],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : 
+	[
+		"D:/SOFTWARE/LIFE/C++/QT/log/Tools/mingw1310_64/bin/c++.exe",
+		"-std=gnu++17",
+		"-dM",
+		"-E",
+		"-c",
+		"D:/SOFTWARE/LIFE/C++/QT/log/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp"
+	],
+	"MOC_PREDEFS_FILE" : "D:/QT/project01/build/qmysql-plugin/mysql/QMYSQLDriverPlugin_autogen/moc_predefs.h",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : [],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 8,
+	"PARSE_CACHE_FILE" : "D:/QT/project01/build/qmysql-plugin/mysql/CMakeFiles/QMYSQLDriverPlugin_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/bin/moc.exe",
+	"QT_UIC_EXECUTABLE" : "",
+	"QT_VERSION_MAJOR" : 6,
+	"QT_VERSION_MINOR" : 11,
+	"SETTINGS_FILE" : "D:/QT/project01/build/qmysql-plugin/mysql/CMakeFiles/QMYSQLDriverPlugin_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/Src/qtbase/src/plugins/sqldrivers/mysql/main.cpp",
+			"Mu",
+			null
+		],
+		[
+			"D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/Src/qtbase/src/plugins/sqldrivers/mysql/qsql_mysql.cpp",
+			"Mu",
+			null
+		]
+	],
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

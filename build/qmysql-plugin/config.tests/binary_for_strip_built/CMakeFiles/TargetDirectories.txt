@@ -1,0 +1,4 @@
+D:/QT/project01/build/qmysql-plugin/config.tests/binary_for_strip_built/CMakeFiles/lib1.dir
+D:/QT/project01/build/qmysql-plugin/config.tests/binary_for_strip_built/CMakeFiles/print_lib_path.dir
+D:/QT/project01/build/qmysql-plugin/config.tests/binary_for_strip_built/CMakeFiles/edit_cache.dir
+D:/QT/project01/build/qmysql-plugin/config.tests/binary_for_strip_built/CMakeFiles/rebuild_cache.dir

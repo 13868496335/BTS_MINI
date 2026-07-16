@@ -1,0 +1,305 @@
+2026-05-29 14:49:52.178 [INFO] logger installed
+2026-05-29 14:53:41.537 [INFO] logger installed
+2026-05-29 14:54:05.678 [INFO] logger installed
+2026-05-29 14:54:57.771 [INFO] logger installed
+2026-05-29 15:37:48.594 [INFO] logger installed
+2026-05-29 15:57:04.728 [INFO] logger installed
+2026-05-29 15:57:18.733 [INFO] logger installed
+2026-05-29 16:14:50.427 [INFO] logger installed
+2026-05-29 16:36:49.468 [INFO] logger installed
+2026-05-29 16:36:49.476 [ERROR] [WARN] QSqlDatabase: can not load requested driver 'QMYSQL', available drivers: QIBASE QSQLITE QMIMER QMARIADB QMYSQL QOCI QODBC QPSQL
+2026-05-29 16:37:18.136 [INFO] logger installed
+2026-05-29 16:37:18.143 [ERROR] [WARN] QSqlDatabase: can not load requested driver 'QMYSQL', available drivers: QIBASE QSQLITE QMIMER QMARIADB QMYSQL QOCI QODBC QPSQL
+2026-05-29 16:40:13.898 [INFO] logger installed
+2026-05-29 16:40:13.904 [ERROR] [WARN] QSqlDatabase: can not load requested driver 'QMYSQL', available drivers: QIBASE QSQLITE QMIMER QMARIADB QMYSQL QOCI QODBC QPSQL
+2026-05-29 16:41:13.637 [INFO] logger installed
+2026-05-29 16:41:13.805 [ERROR] [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 16:41:13.806 [ERROR] [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 16:41:13.807 [ERROR] [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 16:41:13.807 [ERROR] [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 16:41:23.401 [INFO] logger installed
+2026-05-29 16:41:23.483 [ERROR] [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 16:41:23.484 [ERROR] [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 16:41:23.485 [ERROR] [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 16:41:23.486 [ERROR] [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 16:41:56.978 [INFO] logger installed
+2026-05-29 16:41:57.228 [ERROR] [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 16:41:57.231 [ERROR] [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 16:41:57.234 [ERROR] [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 16:41:57.236 [ERROR] [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 16:42:34.584 [INFO] logger installed
+2026-05-29 16:42:34.590 [ERROR] [WARN] QSqlDatabase: can not load requested driver 'QMYSQL', available drivers: QIBASE QSQLITE QMIMER QMARIADB QMYSQL QOCI QODBC QPSQL
+2026-05-29 16:42:50.831 [INFO] logger installed
+2026-05-29 16:42:50.990 [ERROR] [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 16:42:50.990 [ERROR] [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 16:42:50.991 [ERROR] [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 16:42:50.992 [ERROR] [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 16:43:02.085 [INFO] logger installed
+2026-05-29 16:43:02.096 [ERROR] [WARN] QSqlDatabase: can not load requested driver 'QMYSQL', available drivers: QIBASE QSQLITE QMIMER QMARIADB QMYSQL QOCI QODBC QPSQL
+2026-05-29 16:43:19.250 [INFO] logger installed
+2026-05-29 16:43:19.346 [ERROR] [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 16:43:19.347 [ERROR] [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 16:43:19.348 [ERROR] [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 16:43:19.349 [ERROR] [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 16:43:20.272 [INFO] logger installed
+2026-05-29 16:43:20.331 [ERROR] [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 16:43:20.332 [ERROR] [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 16:43:20.333 [ERROR] [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 16:43:20.334 [ERROR] [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 16:45:54.555 [INFO] logger installed
+2026-05-29 16:45:54.781 [ERROR] [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 16:45:54.783 [ERROR] [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 16:45:54.786 [ERROR] [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 16:45:54.787 [ERROR] [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 16:46:05.456 [INFO] logger installed
+2026-05-29 16:46:05.501 [ERROR] [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 16:46:05.501 [ERROR] [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 16:46:05.502 [ERROR] [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 16:46:05.503 [ERROR] [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 16:49:03.995 [INFO] logger installed
+2026-05-29 16:49:04.040 [ERROR] [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 16:49:04.042 [ERROR] [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 16:49:04.043 [ERROR] [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 16:49:04.044 [ERROR] [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 16:49:29.535 [INFO] logger installed
+2026-05-29 16:49:29.538 [ERROR] [INFO] checking directory path "D:/QT/project01/build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/sqldrivers" ...
+2026-05-29 16:49:29.541 [ERROR] [INFO] looking at "qsqlibase.dll"
+2026-05-29 16:49:29.543 [ERROR] [INFO] Found metadata in lib D:/QT/project01/build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/sqldrivers/qsqlibase.dll, metadata=
+{
+    "IID": "org.qt-project.Qt.QSqlDriverFactoryInterface",
+    "MetaData": {
+        "Keys": [
+            "QIBASE"
+        ]
+    },
+    "archlevel": 2,
+    "className": "QIBaseDriverPlugin",
+    "debug": false,
+    "version": 396032
+}
+
+
+2026-05-29 16:49:29.544 [ERROR] [INFO] Got keys from plugin meta data QList("QIBASE")
+2026-05-29 16:49:29.545 [ERROR] [INFO] looking at "qsqlite.dll"
+2026-05-29 16:49:29.546 [ERROR] [INFO] Found metadata in lib D:/QT/project01/build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/sqldrivers/qsqlite.dll, metadata=
+{
+    "IID": "org.qt-project.Qt.QSqlDriverFactoryInterface",
+    "MetaData": {
+        "Keys": [
+            "QSQLITE"
+        ]
+    },
+    "archlevel": 2,
+    "className": "QSQLiteDriverPlugin",
+    "debug": false,
+    "version": 396032
+}
+
+
+2026-05-29 16:49:29.547 [ERROR] [INFO] Got keys from plugin meta data QList("QSQLITE")
+2026-05-29 16:49:29.548 [ERROR] [INFO] looking at "qsqlmimer.dll"
+2026-05-29 16:49:29.549 [ERROR] [INFO] Found metadata in lib D:/QT/project01/build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/sqldrivers/qsqlmimer.dll, metadata=
+{
+    "IID": "org.qt-project.Qt.QSqlDriverFactoryInterface",
+    "MetaData": {
+        "Keys": [
+            "QMIMER"
+        ]
+    },
+    "archlevel": 2,
+    "className": "QMimerSQLDriverPlugin",
+    "debug": false,
+    "version": 396032
+}
+
+
+2026-05-29 16:49:29.549 [ERROR] [INFO] Got keys from plugin meta data QList("QMIMER")
+2026-05-29 16:49:29.551 [ERROR] [INFO] looking at "qsqlmysql.dll"
+2026-05-29 16:49:29.552 [ERROR] [INFO] Found metadata in lib D:/QT/project01/build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/sqldrivers/qsqlmysql.dll, metadata=
+{
+    "IID": "org.qt-project.Qt.QSqlDriverFactoryInterface",
+    "MetaData": {
+        "Keys": [
+            "QMYSQL",
+            "QMARIADB"
+        ]
+    },
+    "archlevel": 2,
+    "className": "QMYSQLDriverPlugin",
+    "debug": false,
+    "version": 396032
+}
+
+
+2026-05-29 16:49:29.554 [ERROR] [INFO] Got keys from plugin meta data QList("QMYSQL", "QMARIADB")
+2026-05-29 16:49:29.556 [ERROR] [INFO] looking at "qsqloci.dll"
+2026-05-29 16:49:29.557 [ERROR] [INFO] Found metadata in lib D:/QT/project01/build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/sqldrivers/qsqloci.dll, metadata=
+{
+    "IID": "org.qt-project.Qt.QSqlDriverFactoryInterface",
+    "MetaData": {
+        "Keys": [
+            "QOCI"
+        ]
+    },
+    "archlevel": 2,
+    "className": "QOCIDriverPlugin",
+    "debug": false,
+    "version": 396032
+}
+
+
+2026-05-29 16:49:29.559 [ERROR] [INFO] Got keys from plugin meta data QList("QOCI")
+2026-05-29 16:49:29.560 [ERROR] [INFO] looking at "qsqlodbc.dll"
+2026-05-29 16:49:29.561 [ERROR] [INFO] Found metadata in lib D:/QT/project01/build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/sqldrivers/qsqlodbc.dll, metadata=
+{
+    "IID": "org.qt-project.Qt.QSqlDriverFactoryInterface",
+    "MetaData": {
+        "Keys": [
+            "QODBC"
+        ]
+    },
+    "archlevel": 2,
+    "className": "QODBCDriverPlugin",
+    "debug": false,
+    "version": 396032
+}
+
+
+2026-05-29 16:49:29.563 [ERROR] [INFO] Got keys from plugin meta data QList("QODBC")
+2026-05-29 16:49:29.564 [ERROR] [INFO] looking at "qsqlpsql.dll"
+2026-05-29 16:49:29.565 [ERROR] [INFO] Found metadata in lib D:/QT/project01/build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/sqldrivers/qsqlpsql.dll, metadata=
+{
+    "IID": "org.qt-project.Qt.QSqlDriverFactoryInterface",
+    "MetaData": {
+        "Keys": [
+            "QPSQL"
+        ]
+    },
+    "archlevel": 2,
+    "className": "QPSQLDriverPlugin",
+    "debug": false,
+    "version": 396032
+}
+
+
+2026-05-29 16:49:29.565 [ERROR] [INFO] Got keys from plugin meta data QList("QPSQL")
+2026-05-29 16:49:29.568 [ERROR] [INFO] "D:/QT/project01/build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/sqldrivers/qsqlmysql.dll" loaded library
+2026-05-29 16:49:29.653 [ERROR] [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 16:49:29.654 [ERROR] [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 16:49:29.655 [ERROR] [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 16:49:29.656 [ERROR] [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 16:49:29.664 [ERROR] [INFO] "D:/QT/project01/build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/sqldrivers/qsqlmysql.dll" unloaded library 
+2026-05-29 16:49:29.666 [ERROR] [INFO] "D:/QT/project01/build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/styles/qmodernwindowsstyle.dll" unloaded library 
+2026-05-29 16:49:29.668 [ERROR] [INFO] "D:/QT/project01/build/Desktop_Qt_6_11_0_MinGW_64_bit-Release/platforms/qwindows.dll" unloaded library 
+2026-05-29 16:51:38.058 [INFO] logger installed
+2026-05-29 16:51:38.177 [ERROR] [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 16:51:38.179 [ERROR] [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 16:51:38.180 [ERROR] [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 16:51:38.180 [ERROR] [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 16:51:44.970 [INFO] logger installed
+2026-05-29 16:51:45.045 [ERROR] [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 16:51:45.045 [ERROR] [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 16:51:45.047 [ERROR] [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 16:51:45.048 [ERROR] [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 16:51:55.778 [INFO] logger installed
+2026-05-29 16:51:55.951 [ERROR] [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 16:51:55.955 [ERROR] [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 16:51:55.957 [ERROR] [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 16:51:55.959 [ERROR] [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 16:52:16.892 [INFO] logger installed
+2026-05-29 16:52:16.989 [ERROR] [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 16:52:16.991 [ERROR] [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 16:52:16.991 [ERROR] [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 16:52:16.993 [ERROR] [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 16:52:50.100 [INFO] logger installed
+2026-05-29 16:53:27.582 [INFO] logger installed
+2026-05-29 16:53:27.616 [ERROR] [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 16:53:27.616 [ERROR] [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 16:53:27.618 [ERROR] [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 16:53:27.618 [ERROR] [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 16:57:19.843 [INFO] logger installed
+2026-05-29 16:57:19.886 [ERROR] [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 16:57:19.887 [ERROR] [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 16:57:19.888 [ERROR] [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 16:57:19.889 [ERROR] [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 16:58:24.066 [INFO] logger installed
+2026-05-29 16:58:24.182 [ERROR] [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 16:58:24.184 [ERROR] [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 16:58:24.185 [ERROR] [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 16:58:24.187 [ERROR] [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 16:58:42.520 [INFO] logger installed
+2026-05-29 16:58:42.588 [ERROR] [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 16:58:42.589 [ERROR] [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 16:58:42.591 [ERROR] [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 16:58:42.592 [ERROR] [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 16:59:06.593 [INFO] logger installed
+2026-05-29 16:59:06.662 [ERROR] [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 16:59:06.663 [ERROR] [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 16:59:06.665 [ERROR] [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 16:59:06.666 [ERROR] [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 18:04:32.195 [INFO] logger installed
+2026-05-29 18:04:32.320 [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 18:04:32.321 [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 18:04:32.322 [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 18:04:32.323 [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 18:05:03.570 [INFO] logger installed
+2026-05-29 18:05:03.640 [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 18:05:03.642 [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 18:05:03.645 [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 18:05:03.646 [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 18:05:21.881 [INFO] logger installed
+2026-05-29 18:05:21.945 [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 18:05:21.947 [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 18:05:21.947 [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 18:05:21.948 [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 18:05:39.555 [INFO] logger installed
+2026-05-29 18:05:39.603 [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 18:05:39.606 [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 18:05:39.609 [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 18:05:39.611 [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 18:05:48.184 [INFO] logger installed
+2026-05-29 18:05:48.255 [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 18:05:48.257 [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 18:05:48.259 [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 18:05:48.262 [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 18:08:55.657 [INFO] logger installed
+2026-05-29 18:08:55.714 [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 18:08:55.716 [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 18:08:55.719 [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 18:08:55.720 [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 18:12:31.555 [INFO] logger installed
+2026-05-29 18:14:42.526 [ERROR] [FATAL] ASSERT failure in MainWindow: "Called object is not of the correct type (class destructor may have already run)", file D:/SOFTWARE/LIFE/C++/QT/log/6.11.0/mingw_64/include/QtCore/qobjectdefs_impl.h, line 105
+2026-05-29 18:16:27.599 [INFO] logger installed
+2026-05-29 18:16:27.664 [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 18:16:27.665 [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 18:16:27.667 [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 18:16:27.669 [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 18:16:33.599 [INFO] logger installed
+2026-05-29 18:16:33.638 [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 18:16:33.639 [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 18:16:33.640 [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 18:16:33.641 [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 18:16:48.851 [INFO] logger installed
+2026-05-29 18:16:48.883 [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 18:16:48.884 [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 18:16:48.885 [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 18:16:48.886 [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 18:18:32.646 [INFO] logger installed
+2026-05-29 18:18:32.740 [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 18:18:32.742 [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 18:18:32.745 [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 18:18:32.747 [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 18:18:45.620 [INFO] logger installed
+2026-05-29 18:18:45.727 [WARN] QQmlApplicationEngine failed to load component
+2026-05-29 18:18:45.729 [WARN] qrc:/qml/LoginPage.qml:3:1: 模块“QtQuick.Layouts”没有安装
+2026-05-29 18:18:45.736 [WARN] qrc:/qml/LoginPage.qml:2:1: 模块“QtQuick.Controls”没有安装
+2026-05-29 18:18:45.741 [WARN] qrc:/qml/LoginPage.qml:1:1: 模块“QtQuick”没有安装
+2026-05-29 18:20:13.054 [INFO] logger installed
+2026-05-29 18:22:35.454 [INFO] logger installed
+2026-05-29 18:22:47.404 [INFO] logger installed
+2026-05-29 18:23:00.966 [INFO] logger installed
+2026-05-29 18:23:32.490 [INFO] logger installed
+2026-06-07 13:19:38.671 [INFO] logger installed
+2026-06-08 09:56:17.638 [INFO] logger installed
+2026-07-16 14:53:32.404 [INFO] logger installed
+2026-07-16 14:56:12.362 [INFO] logger installed
